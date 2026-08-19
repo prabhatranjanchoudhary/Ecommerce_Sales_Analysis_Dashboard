@@ -1,0 +1,2 @@
+# Ecommerce_Sales_Analysis_Dashboard
+An interactive Microsoft Excel dashboard built to analyze 1,000 e-commerce orders and approximately ₹35.2 lakh in revenue. The project explores sales performance across products, categories, occasions, customer gender, cities, and months using PivotTables, PivotCharts, calculated fields, KPIs, and interactive slicers. The dashboard transforms raw transaction data into actionable insights that can support product, marketing, and sales decisions
